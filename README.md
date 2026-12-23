@@ -576,6 +576,10 @@ PostgreSQL 是先进的开源数据库，其功能强大、一专多长，潜能
 
 # 个人感想
 
+[2026 年 12 月，某数据库从业者的一天](https://mp.weixin.qq.com/s/MhFYxuvtmT7zrub6pPuuOg)
+
+[当错误也能被完美论证，我们凭什么相信？](https://mp.weixin.qq.com/s/SdgWu28zyZemMSfzSPsmpw)
+
 [技术不会自己长腿：读《疯传》有感](https://mp.weixin.qq.com/s/Bi5N9kGF7gKI0QiMJVcDqA)
 
 [别把数据库技术写成饭圈文学，降智](https://mp.weixin.qq.com/s/xwk2mzkQeBf_y0qlt0KWug)
@@ -731,6 +735,8 @@ PostgreSQL 是先进的开源数据库，其功能强大、一专多长，潜能
 [序列的这些坑，你造吗？](https://mp.weixin.qq.com/s?__biz=MzUyOTAyMzMyNg==&mid=2247487128&idx=1&sn=92e80b386876ee4c5e62b4e9585c8ba1&chksm=fa6626a9cd11afbfb978f5095ed28a914e5264c3152a4dcb9411654f824db65b9f74e2d0df8b&token=1153899980&lang=zh_CN#rd)
 
 # 插件与工具
+
+[PGSimCity - PostgreSQL 工作原理可视化解析](https://mp.weixin.qq.com/s/7KJCxzBNXGAdc_qWPHU1zA)
 
 [为什么 pgvector 会将索引限制在 2000 维？](https://mp.weixin.qq.com/s/DOUY-lpLMcUsQhwCYQLDdQ)
 
