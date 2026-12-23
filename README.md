@@ -454,6 +454,8 @@ PostgreSQL 是先进的开源数据库，其功能强大、一专多长，潜能
 
 # 面试与资料汇总
 
+[《PostgreSQL 内参》中文版之后，轮到查询优化了](https://mp.weixin.qq.com/s/0HNrkE4e8vOgp_k6EpArCQ)
+
 [说个秘密，postgres-howto 中文站它更新了](https://mp.weixin.qq.com/s/qa0cb53VgzbWAmEpj_cI3Q)
 
 [个人主页悄悄上新了](https://mp.weixin.qq.com/s/J5P7tYHh-LSb54kgCZLOhw)
