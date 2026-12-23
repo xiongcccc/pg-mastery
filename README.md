@@ -110,6 +110,8 @@ PostgreSQL 是先进的开源数据库，其功能强大、一专多长，潜能
 
 # 数据库生态
 
+[PostgreSQL 的 2026 与下一个十年](https://mp.weixin.qq.com/s/a4NWZZSmg6l0-hL7c7oKzQ)
+
 [从数据库到后端底座：HigoBase 想讲一个什么新故事？](https://mp.weixin.qq.com/s/aBk4hEkyQAmVGo6LAMyPGg)
 
 [OpenTeleDB 测评，XStore 是惊喜！](https://mp.weixin.qq.com/s/42s-Mn6DusAQSK_wizC7jw)
